@@ -21,7 +21,7 @@ devices, or any management interface.** Every design decision follows from it.
 | Phase | Status |
 |---|---|
 | 0 — Decisions and setup | ✅ Complete |
-| 1 — Hardware bring-up | 🚧 In Progress |
+| 1 — Hardware bring-up | ✅ Complete |
 | 2 — Network core | ⏳ Queued |
 
 **Where this is heading (week 20):** Atlas replaces my paid streaming and subscription services and is in real use, and I use Break at least twice a week to feed security research, public write-ups, and hands-on practice. See the [Phase 1 write-up](docs/03-atlas-build.md) for the latest progress.
