@@ -8,6 +8,7 @@ This is the sanitized hardware inventory for Janus Lab. Specific model numbers a
 
 ## Network
 *   **ISP Modem:** Provided by ISP, bridging mode.
+*   **Netgear Switch:** Unmanaged 8-port gigabit switch (bridges modem to router due to cable distance).
 *   **Lab Router:** Wi-Fi 6E Tri-Band consumer router. Role: Primary gateway and household Wi-Fi.
 *   **Zone Firewall:** Enterprise-grade firewall appliance (unpatched, no support subscription). Role: Enforces zone isolation between Home, Atlas, and Break.
 *   **Lab Switch:** Repurposed enterprise firewall appliance (acting as a Layer 2 switch). Role: Break zone connectivity and a deliberate target.
@@ -16,5 +17,6 @@ This is the sanitized hardware inventory for Janus Lab. Specific model numbers a
 *   **Atlas Boot/VM:** 2x 256GB SSDs (mirrored).
 *   **Atlas Data:** 2x 1TB HDDs (mirrored).
 *   **Atlas Media:** 2TB USB External HDD.
-*   **Break Storage:** 1x 256GB SSD (OS), 1x 1TB SSD (disposable VM data).
+*   **Break Storage:** 1x 256GB SSD (OS), 1x 1TB SSD (disposable VM data), 1x 500GB NVMe (Crucial P3).
+*   **Unassigned/Spares:** 1x NVMe (Micron 2450), various spare SATA drives.
 *   *Plus various spares and retired drives.*
