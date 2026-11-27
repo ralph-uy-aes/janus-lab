@@ -1,6 +1,6 @@
 # Phase 1: Hardware Bring-Up & Triage
 
-**Status:** In Progress
+**Status:** Complete
 
 ## The Goal
 Phase 1 is where the theoretical plans meet the physical reality of a decade-old hardware stack. The goal was to prove every server, firewall, and hard drive was healthy before trusting it with data, and to replace the household gateway. 
