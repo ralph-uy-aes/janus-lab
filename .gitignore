@@ -1,0 +1,52 @@
+# Secrets and keys
+*.key
+*.pem
+*.ovpn
+*.kdbx
+*.pfx
+*.p12
+.env
+.env.*
+
+# Private folders — any folder named private, anywhere
+.obsidian/
+.smart-env/
+private/
+notes-private/
+**/private/
+
+# Firewall and device config exports
+*.exp
+*.conf
+*.cfg
+*.xml
+!*.xml.example
+
+# Backups and editor leftovers
+*.bak
+*.swp
+*~
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Test fixtures — fake secrets must never be committed
+dummy-secret.txt
+dumm-creds.txt
+test-fixtures/secrets/
+
+# Python (for future scripts)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Terraform / Ansible state — may contain secrets
+*.tfstate
+*.tfstate.*
+*.retry
